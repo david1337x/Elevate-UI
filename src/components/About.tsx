@@ -126,7 +126,7 @@ export function About() {
             transition={{ duration: 0.7, delay: 0.2 }}
             className="md:col-span-2 grid grid-cols-2 gap-4"
           >
-            {stats.map((stat, i) => (
+            {stats.map((stat) => (
               <div
                 key={stat.label}
                 className="glass-panel rounded-3xl p-6 relative overflow-hidden group hover:bg-white/5 transition-all duration-300"
