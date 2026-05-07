@@ -6,7 +6,6 @@ import {
   Github,
   Twitter,
   Disc,
-  Dribbble,
   Calendar,
 } from "lucide-react";
 

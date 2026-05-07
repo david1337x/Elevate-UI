@@ -255,7 +255,7 @@ export function Hero() {
           transition={{ duration: 0.6, delay: 1.1 }}
           className="flex items-center gap-3"
         >
-          {socialLinks.map((social, i) => (
+          {socialLinks.map((social, ) => (
             <motion.a
               key={social.label}
               href={social.href}
